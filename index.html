@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tuition Classes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f2f7ff;
+      color: #333;
+    }
+
+    header {
+      background: #4a90e2;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      padding: 40px 20px;
+      background: #fff;
+    }
+
+    .stat {
+      text-align: center;
+    }
+
+    .stat h2 {
+      font-size: 2.5rem;
+      color: #4a90e2;
+    }
+
+    .stat p {
+      margin-top: 5px;
+      font-size: 1.1rem;
+    }
+
+    .cta-section {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .cta-button {
+      background: #4a90e2;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 50px;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+
+    .cta-button:hover {
+      transform: scale(1.05);
+    }
+
+    .cta-button::before {
+      content: "";
+      position: absolute;
+      top: -50%;
+      left: -50%;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+      animation: shine 1.5s infinite linear;
+      transform: rotate(45deg);
+    }
+
+    @keyframes shine {
+      0% {
+        transform: translateX(-100%) rotate(45deg);
+      }
+      100% {
+        transform: translateX(100%) rotate(45deg);
+      }
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #eee;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Bright Minds Tuition</h1>
+    <p>Unlock Your Child’s Potential with Expert Tutors</p>
+  </header>
+
+  <section class="stats">
+    <div class="stat">
+      <h2>95%</h2>
+      <p>Success Rate</p>
+    </div>
+    <div class="stat">
+      <h2>50+</h2>
+      <p>Happy Students</p>
+    </div>
+    <div class="stat">
+      <h2>10+</h2>
+      <p>Years Experience</p>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Start Your Journey Today!</h2>
+    <p>Enroll now and join our growing family of achievers.</p>
+    <br>
+    <button class="cta-button" onclick="handleClick()">Join Now</button>
+  </section>
+
+  <footer>
+    &copy; 2025 Bright Minds Tuition. All rights reserved.
+  </footer>
+
+  <script>
+    function handleClick() {
+      alert(" Join or die ");
+    }
+  </script>
+
+</body>
+</html>
